@@ -1,0 +1,22 @@
+Copyright (c) 2026 iKawn Inc. All rights reserved.
+
+iKawn Mirror Android SDK | Proprietary software
+
+Anyone may download, install and integrate this SDK under the iKawn Terms
+of Use at https://ikawn.com/terms-and-conditions/. No partner status,
+enterprise plan, invitation, app approval or separate agreement is required
+by iKawn to use the SDK.
+
+iKawn grants you a worldwide, non-exclusive, royalty-free licence to use
+the SDK with iKawn services, adapt the sample code, and embed and distribute
+the compiled SDK and sample code as part of your applications, including
+commercial applications and applications you build for clients.
+
+API calls remain subject to normal Platform authentication, usage limits
+and charges. The SDK licence does not include free API usage.
+
+iKawn retains ownership of its SDK. You may not redistribute the SDK as a
+standalone product, or reverse engineer, decompile or disassemble the SDK
+binary except where applicable law expressly permits it.
+
+Third-party components are governed by their respective upstream licences.
